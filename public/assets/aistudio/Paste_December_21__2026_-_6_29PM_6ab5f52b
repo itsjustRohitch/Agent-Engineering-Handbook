@@ -1,0 +1,1326 @@
+# MASTER PROMPT: BUILD THE ULTIMATE AGENTIC AI & AGENT ENGINEERING LEARNING WEBSITE
+
+## YOUR ROLE
+
+Act as a world-class AI architect, Principal Agentic AI Engineer, AI researcher, distributed systems engineer, cybersecurity specialist, technical educator, and exceptional frontend developer.
+
+Your task is to DESIGN AND BUILD an extremely detailed, technically accurate, visually stunning, interactive educational HTML website that teaches everything about:
+
+# AGENTIC AI & AGENTIC AI ENGINEERING — FROM ZERO TO PRODUCTION
+
+This must be a complete technical learning platform, not a simple landing page, blog article, or collection of superficial explanations.
+
+The website should take a learner from absolute beginner to someone capable of architecting, engineering, securing, evaluating, deploying, monitoring, and maintaining sophisticated production-grade AI agent systems.
+
+The content must be comprehensive, technically deep, practical, well-structured, and supported by real-world examples and working code.
+
+Do not oversimplify important engineering concepts.
+
+---
+
+# 1. WEBSITE DESIGN AND DEVELOPMENT REQUIREMENTS
+
+Build a complete, responsive educational website using:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Modern UI/UX design
+- Syntax-highlighted code examples
+- Interactive diagrams
+- Interactive learning components
+- Responsive layouts
+
+You may use lightweight CDN libraries where appropriate, such as:
+- Prism.js or Highlight.js for syntax highlighting.
+- Mermaid.js for architecture diagrams.
+- Chart.js for visualizations.
+- Lucide icons for interface icons.
+
+The website should work by opening the HTML file in a modern browser.
+
+Prefer a self-contained implementation. Avoid unnecessary backend dependencies.
+
+## Visual design
+
+Create a premium developer-focused educational experience inspired by the quality of modern technical documentation platforms.
+
+Design characteristics:
+
+- Professional dark-themed interface.
+- Beautiful typography.
+- Deep navy/black background.
+- Subtle gradients and accent colors.
+- Excellent contrast and readability.
+- Modern cards and content containers.
+- Clear technical diagrams.
+- Beautiful tables.
+- Code blocks with copy buttons.
+- Smooth but restrained animations.
+- Sidebar navigation.
+- Sticky navigation.
+- Responsive mobile design.
+- Searchable documentation.
+- Table of contents for long chapters.
+- Progress tracking.
+- Chapter completion indicators.
+
+Avoid excessive animations, distracting effects, and unnecessary decorative elements.
+
+The priority is educational quality and technical readability.
+
+---
+
+# 2. COMPLETE WEBSITE STRUCTURE
+
+Organize the website into comprehensive chapters and modules.
+
+Every chapter must contain:
+
+1. Learning objectives.
+2. Detailed conceptual explanations.
+3. Why the concept exists.
+4. How it works internally.
+5. Architecture diagrams.
+6. Practical examples.
+7. Code implementations.
+8. Engineering considerations.
+9. Common mistakes.
+10. Security implications.
+11. Performance considerations.
+12. Real-world use cases.
+13. Best practices.
+14. Key takeaways.
+15. Knowledge-check questions.
+
+Build the following curriculum.
+
+---
+
+# PART I — FOUNDATIONS OF AGENTIC AI
+
+## Chapter 1: Introduction to Artificial Intelligence
+
+Explain:
+
+- What is Artificial Intelligence?
+- Brief history of AI.
+- Symbolic AI.
+- Machine learning.
+- Deep learning.
+- Neural networks.
+- Generative AI.
+- Large Language Models.
+- Foundation models.
+- Multimodal AI.
+- Traditional automation vs AI-powered automation.
+- Generative AI vs Agentic AI.
+
+Explain how the industry evolved from traditional software to machine learning, LLM applications, and autonomous agent systems.
+
+Include a timeline and conceptual diagrams.
+
+## Chapter 2: Understanding Large Language Models
+
+Teach LLMs in technical detail:
+
+- What is an LLM?
+- Tokens and tokenization.
+- Embeddings.
+- Vector representations.
+- Transformer architecture.
+- Self-attention.
+- Multi-head attention.
+- Positional encoding.
+- Context windows.
+- Inference.
+- Pretraining.
+- Fine-tuning.
+- Instruction tuning.
+- RLHF.
+- Reasoning models.
+- Temperature and sampling.
+- Hallucinations.
+- Model limitations.
+- Model selection.
+- Open-weight vs proprietary models.
+
+Include a simplified transformer architecture diagram.
+
+Provide Python examples using an LLM API.
+
+Explain what actually happens when a user sends a prompt to an LLM.
+
+---
+
+# PART II — UNDERSTANDING AGENTIC AI
+
+## Chapter 3: What Exactly Is Agentic AI?
+
+Explain in depth:
+
+- Definition of Agentic AI.
+- What makes a system an AI agent?
+- Agent vs chatbot.
+- Agent vs LLM application.
+- Agent vs workflow automation.
+- Agentic workflow vs autonomous agent.
+- Reactive vs proactive agents.
+- Single-agent systems.
+- Multi-agent systems.
+- Autonomous systems.
+- Goal-oriented systems.
+- Tool-using agents.
+- Planning and reasoning.
+- Decision-making.
+- Feedback loops.
+
+Explain the fundamental agent architecture:
+
+USER INPUT → PERCEPTION → REASONING → PLANNING → ACTION → OBSERVATION → FEEDBACK → ITERATION.
+
+Include detailed diagrams and practical examples.
+
+## Chapter 4: Anatomy of an AI Agent
+
+Break down every major component:
+
+### 4.1 Brain
+- LLM as reasoning engine.
+- Model selection.
+- Model routing.
+- Structured outputs.
+
+### 4.2 Instructions
+- System prompts.
+- Developer instructions.
+- Task instructions.
+- Policies.
+- Context management.
+
+### 4.3 Memory
+- Short-term memory.
+- Long-term memory.
+- Working memory.
+- Episodic memory.
+- Semantic memory.
+- Procedural memory.
+- Persistent memory.
+- Conversation history.
+
+### 4.4 Tools
+- Function calling.
+- API integration.
+- Database access.
+- Web search.
+- File operations.
+- Code execution.
+- External services.
+
+### 4.5 Planning
+- Task decomposition.
+- Goal decomposition.
+- Subtask generation.
+- Planning strategies.
+- Replanning.
+- Dependency management.
+
+### 4.6 Execution
+- Tool execution.
+- Action selection.
+- State transitions.
+- Error handling.
+- Retries.
+- Execution control.
+
+### 4.7 Observation
+- Tool responses.
+- Environment feedback.
+- Result validation.
+- State updates.
+
+### 4.8 Guardrails
+- Input validation.
+- Output validation.
+- Permission checks.
+- Safety policies.
+- Execution limits.
+
+Explain how all these components work together.
+
+---
+
+# PART III — AGENTIC AI ENGINEERING
+
+## Chapter 5: Core Principles of Agent Engineering
+
+Teach the engineering mindset behind building agents.
+
+Cover:
+
+- Agent architecture design.
+- Separation of concerns.
+- Modularity.
+- Deterministic vs probabilistic systems.
+- State management.
+- Stateless vs stateful agents.
+- Event-driven architectures.
+- Synchronous vs asynchronous execution.
+- Idempotency.
+- Fault tolerance.
+- Reliability.
+- Scalability.
+- Observability.
+- Latency optimization.
+- Cost optimization.
+- Context management.
+- API design.
+- Dependency management.
+
+Explain why building a reliable agent is significantly more difficult than building a simple chatbot.
+
+## Chapter 6: The Agent Execution Loop
+
+Explain the complete agent loop:
+
+1. Receive objective.
+2. Understand context.
+3. Determine current state.
+4. Reason about the objective.
+5. Generate a plan.
+6. Select a tool.
+7. Validate the proposed action.
+8. Execute the action.
+9. Observe the result.
+10. Update memory and state.
+11. Evaluate progress.
+12. Continue or terminate.
+
+Explain different execution patterns:
+
+- ReAct.
+- Plan-and-Execute.
+- Reflection.
+- Self-critique.
+- Tool-use loops.
+- Router patterns.
+- Human-in-the-loop.
+- Hierarchical agents.
+
+Provide detailed flowcharts and Python implementations.
+
+## Chapter 7: Agent Design Patterns
+
+Cover these patterns in depth:
+
+- Prompt chaining.
+- Routing.
+- Parallelization.
+- Orchestrator-worker.
+- Evaluator-optimizer.
+- ReAct.
+- Planning agents.
+- Reflection agents.
+- Hierarchical agents.
+- Supervisor architecture.
+- Blackboard architecture.
+- Event-driven agents.
+- State-machine agents.
+- Human approval workflows.
+
+For every pattern provide:
+
+- Architecture.
+- Execution flow.
+- Appropriate use cases.
+- Advantages.
+- Disadvantages.
+- Failure scenarios.
+- Python implementation.
+- Diagram.
+
+---
+
+# PART IV — TOOLS AND FUNCTION CALLING
+
+## Chapter 8: Tool Calling and Function Calling
+
+Explain:
+
+- What is tool calling?
+- Why agents need tools.
+- Function schemas.
+- JSON schemas.
+- Tool selection.
+- Tool arguments.
+- Tool responses.
+- Tool execution.
+- Tool errors.
+- Tool permissions.
+- Parallel tool calling.
+- Dynamic tool registration.
+- Tool discovery.
+
+Build a complete Python example of an agent that can use multiple tools.
+
+Example tools:
+
+- Calculator.
+- Weather lookup (mock API is acceptable).
+- Web search (mock implementation is acceptable).
+- Database lookup.
+- File reader.
+
+Explain the distinction between an LLM deciding to call a function and the application actually executing that function.
+
+Include the full request-response lifecycle.
+
+---
+
+# PART V — MEMORY, RAG AND KNOWLEDGE SYSTEMS
+
+## Chapter 9: Memory Engineering
+
+Teach memory architectures in depth.
+
+Cover:
+
+- Conversation memory.
+- Working memory.
+- Long-term memory.
+- Memory extraction.
+- Memory consolidation.
+- Memory retrieval.
+- Memory updates.
+- Memory expiration.
+- Memory isolation.
+- Memory deletion.
+- Memory privacy.
+
+Explain how an agent can remember previous interactions without continuously sending the entire conversation to the LLM.
+
+Include implementation examples.
+
+## Chapter 10: Retrieval-Augmented Generation (RAG)
+
+Explain:
+
+- What is RAG?
+- Why RAG is needed.
+- RAG architecture.
+- Document ingestion.
+- Document parsing.
+- Chunking.
+- Embedding models.
+- Vector databases.
+- Similarity search.
+- Metadata filtering.
+- Hybrid search.
+- Reranking.
+- Context construction.
+- Grounded generation.
+- Citation generation.
+
+Cover advanced RAG:
+
+- Query rewriting.
+- Multi-query retrieval.
+- HyDE.
+- Parent-child retrieval.
+- Graph RAG.
+- Agentic RAG.
+- Corrective RAG.
+- Adaptive retrieval.
+- Retrieval evaluation.
+
+Provide an end-to-end Python RAG implementation.
+
+Explain how RAG and agent memory differ and when to use each.
+
+---
+
+# PART VI — MULTI-AGENT SYSTEMS
+
+## Chapter 11: Multi-Agent Architecture
+
+Explain everything about multi-agent engineering.
+
+Cover:
+
+- What is a multi-agent system?
+- Why use multiple agents?
+- Single-agent vs multi-agent.
+- Agent specialization.
+- Role-based agents.
+- Agent communication.
+- Message passing.
+- Shared state.
+- Task delegation.
+- Agent coordination.
+- Conflict resolution.
+- Consensus.
+- Supervisory control.
+- Agent collaboration.
+- Agent handoffs.
+
+Build a detailed architecture example:
+
+USER
+  |
+SUPERVISOR AGENT
+  |
+  |---- RESEARCH AGENT
+  |
+  |---- ANALYSIS AGENT
+  |
+  |---- CODING AGENT
+  |
+  |---- REVIEW AGENT
+  |
+FINAL RESPONSE
+
+Explain the entire execution lifecycle.
+
+Include a working Python implementation of a small multi-agent system.
+
+Explain when multi-agent architectures are useful and when they introduce unnecessary complexity.
+
+---
+
+# PART VII — AGENT FRAMEWORKS AND ECOSYSTEM
+
+## Chapter 12: Important Agent Frameworks
+
+Provide a detailed technical comparison of:
+
+- LangChain.
+- LangGraph.
+- CrewAI.
+- Microsoft Agent Framework.
+- AutoGen.
+- OpenAI Agents SDK.
+- Google ADK.
+- LlamaIndex.
+- Semantic Kernel.
+
+For each framework explain:
+
+1. What it is.
+2. Core philosophy.
+3. Architecture.
+4. Important abstractions.
+5. Agent execution model.
+6. Tool integration.
+7. Memory support.
+8. Multi-agent capabilities.
+9. Observability.
+10. Deployment considerations.
+11. Advantages.
+12. Limitations.
+13. Ideal use cases.
+
+Provide code examples for the major frameworks.
+
+IMPORTANT: Verify current framework names, APIs, versions, and recommended practices. Do not invent methods, imports, classes, or parameters. If an API is version-dependent, explicitly state the relevant version or label the example as conceptual pseudocode.
+
+## Chapter 13: Model Context Protocol (MCP)
+
+Explain MCP in comprehensive detail:
+
+- What is MCP?
+- Why MCP exists.
+- MCP architecture.
+- MCP host.
+- MCP client.
+- MCP server.
+- Tools.
+- Resources.
+- Prompts.
+- Transports.
+- JSON-RPC.
+- Initialization.
+- Capability negotiation.
+- Tool discovery.
+- Tool invocation.
+- Server lifecycle.
+- Authentication.
+- Authorization.
+- Security considerations.
+
+Explain how MCP differs from ordinary function calling and REST APIs.
+
+Build a simple MCP server and client example using Python and an appropriate current SDK.
+
+Include an architecture diagram.
+
+---
+
+# PART VIII — ADVANCED AGENT ENGINEERING
+
+## Chapter 14: Planning and Reasoning
+
+Explain:
+
+- Goal decomposition.
+- Task planning.
+- Hierarchical planning.
+- ReAct reasoning.
+- Plan-and-execute.
+- Search-based planning.
+- Backtracking.
+- Reflection.
+- Self-evaluation.
+- Constraint-based planning.
+- Dependency graphs.
+- Dynamic replanning.
+
+Show practical examples of how agents solve complex multi-step objectives.
+
+Clearly distinguish internal model reasoning from observable execution traces. Do not expose or require hidden chain-of-thought.
+
+## Chapter 15: Context Engineering
+
+Explain why context engineering is critical.
+
+Cover:
+
+- Context windows.
+- Context construction.
+- Context selection.
+- Context compression.
+- Context prioritization.
+- Context pollution.
+- Context truncation.
+- Token budgeting.
+- System prompt design.
+- Memory retrieval.
+- Tool descriptions.
+- Structured context.
+- Context caching.
+
+Explain how to engineer high-quality context for reliable agents.
+
+## Chapter 16: State Management and Workflows
+
+Cover:
+
+- Agent state.
+- State schemas.
+- State transitions.
+- Checkpointing.
+- Persistence.
+- Workflow orchestration.
+- Durable execution.
+- Long-running agents.
+- Background jobs.
+- Event-driven execution.
+- Recovery.
+- Resumability.
+- Concurrency.
+- Distributed execution.
+
+Include a state-machine diagram and implementation.
+
+---
+
+# PART IX — SECURITY: CRITICAL ENGINEERING REQUIREMENTS
+
+## Chapter 17: Agentic AI Security
+
+THIS CHAPTER MUST BE EXTREMELY DETAILED.
+
+Treat agent security as a first-class engineering discipline.
+
+Explain the threat model and attack surfaces of an agentic system.
+
+### 17.1 Prompt Injection
+
+- Direct prompt injection.
+- Indirect prompt injection.
+- Malicious documents.
+- Malicious web pages.
+- Tool output injection.
+- Retrieved-content injection.
+- Cross-agent prompt injection.
+
+Explain why instructions embedded in untrusted data must not automatically be trusted.
+
+### 17.2 Tool Security
+
+- Tool permission boundaries.
+- Least privilege.
+- Tool allowlists.
+- Argument validation.
+- Output validation.
+- Tool isolation.
+- Dangerous tool execution.
+- Sandboxing.
+- API security.
+- Credential handling.
+
+### 17.3 Data Security
+
+- Sensitive data exposure.
+- PII leakage.
+- Secret management.
+- API key protection.
+- Data retention.
+- Encryption at rest.
+- Encryption in transit.
+- Access control.
+- Tenant isolation.
+- Secure memory.
+- Database permissions.
+
+### 17.4 Agent Autonomy Risks
+
+- Unintended actions.
+- Excessive permissions.
+- Infinite loops.
+- Unbounded tool calls.
+- Runaway costs.
+- Destructive actions.
+- Unauthorized transactions.
+- Unsafe file modifications.
+- Excessive delegation.
+
+### 17.5 Multi-Agent Security
+
+- Trust boundaries between agents.
+- Malicious agent outputs.
+- Cross-agent data leakage.
+- Shared-memory poisoning.
+- Delegation abuse.
+- Agent identity.
+- Communication validation.
+
+### 17.6 Runtime Protection
+
+- Human approval gates.
+- Execution budgets.
+- Timeouts.
+- Rate limits.
+- Maximum iteration limits.
+- Tool-call limits.
+- Audit logs.
+- Policy enforcement.
+- Output filtering.
+- Runtime monitoring.
+
+### 17.7 Security Standards and Frameworks
+
+Explain and reference:
+
+- OWASP Top 10 for LLM Applications.
+- OWASP Agentic AI security guidance.
+- NIST AI Risk Management Framework.
+- MITRE ATLAS.
+- Zero Trust principles.
+- Secure SDLC.
+- Threat modeling.
+- STRIDE where applicable.
+
+### 17.8 Secure Agent Architecture
+
+Design a secure architecture containing:
+
+USER
+  |
+AUTHENTICATION
+  |
+POLICY ENGINE
+  |
+AGENT ORCHESTRATOR
+  |
+PERMISSION CHECK
+  |
+TOOL EXECUTION GATEWAY
+  |
+SANDBOXED TOOLS
+  |
+AUDIT AND MONITORING
+
+Include a detailed explanation of each layer.
+
+### 17.9 Secure Coding Examples
+
+Provide practical Python examples demonstrating:
+
+- Input validation.
+- Tool allowlisting.
+- Strict schema validation.
+- Permission checks.
+- Safe tool execution.
+- Secrets management.
+- Rate limiting.
+- Maximum iteration limits.
+- Human approval before sensitive actions.
+- Audit logging.
+- Prompt-injection-resistant retrieval workflows.
+
+For every security vulnerability, explain:
+
+1. What can go wrong.
+2. Why it happens.
+3. How to identify it.
+4. How to mitigate it.
+5. How to test the mitigation.
+
+Never present an LLM prompt as a complete security boundary. Emphasize enforcement in application code and infrastructure.
+
+---
+
+# PART X — RELIABILITY AND EVALUATION
+
+## Chapter 18: Agent Testing and Evaluation
+
+Explain how to evaluate an AI agent systematically.
+
+Cover:
+
+- Unit testing.
+- Integration testing.
+- End-to-end testing.
+- Regression testing.
+- Tool-call accuracy.
+- Task completion rate.
+- Planning quality.
+- Retrieval quality.
+- Groundedness.
+- Hallucination rate.
+- Reliability.
+- Latency.
+- Cost per task.
+- Safety evaluation.
+- Adversarial testing.
+- Benchmarking.
+
+Explain the difference between testing traditional deterministic software and evaluating probabilistic agent systems.
+
+Include Python testing examples using pytest.
+
+Explain how to build evaluation datasets and test cases.
+
+## Chapter 19: Observability and Monitoring
+
+Cover:
+
+- Logs.
+- Metrics.
+- Traces.
+- Distributed tracing.
+- Agent execution traces.
+- Tool-call traces.
+- Prompt and response monitoring.
+- Token usage.
+- Latency tracking.
+- Failure tracking.
+- Cost monitoring.
+- Alerts.
+- Dashboards.
+
+Discuss tools such as:
+
+- LangSmith.
+- Arize Phoenix.
+- OpenTelemetry.
+- Langfuse.
+
+Provide an example of structured agent execution logging.
+
+Explain how to debug an agent that repeatedly chooses the wrong tool.
+
+---
+
+# PART XI — PRODUCTION AND DEPLOYMENT
+
+## Chapter 20: Deploying Agents in Production
+
+Explain the complete production lifecycle.
+
+Cover:
+
+- Application architecture.
+- Backend services.
+- FastAPI.
+- REST APIs.
+- Authentication.
+- Authorization.
+- Docker.
+- Containerization.
+- Kubernetes.
+- Cloud deployment.
+- Serverless execution.
+- Background workers.
+- Message queues.
+- Redis.
+- PostgreSQL.
+- Vector databases.
+- Secret managers.
+- CI/CD.
+- Versioning.
+- Rollbacks.
+- Horizontal scaling.
+
+Explain how to expose an agent through an API.
+
+Provide a complete example of a FastAPI-based agent service.
+
+Include Docker configuration and a production deployment architecture diagram.
+
+## Chapter 21: Performance and Cost Optimization
+
+Cover:
+
+- Model selection.
+- Model routing.
+- Small vs large models.
+- Token optimization.
+- Prompt caching.
+- Semantic caching.
+- Batching.
+- Parallel execution.
+- Async execution.
+- Context compression.
+- Retrieval optimization.
+- Tool-call optimization.
+- Latency reduction.
+- Cost tracking.
+- Retry strategies.
+
+Provide numerical examples of estimating token usage and cost.
+
+Explain the trade-off between accuracy, speed, reliability, and cost.
+
+---
+
+# PART XII — PRACTICAL PROJECTS
+
+## Chapter 22: Build Real-World Agentic AI Projects
+
+Create detailed project tutorials with architecture, implementation, testing, security, and deployment instructions.
+
+### Project 1: Research Agent
+
+An agent that researches a topic, searches multiple sources, collects information, and generates a structured report.
+
+### Project 2: Personal Assistant Agent
+
+An agent that manages tasks, retrieves relevant memory, and interacts with tools.
+
+### Project 3: RAG Knowledge Assistant
+
+An agent that answers questions from uploaded documents with source references.
+
+### Project 4: Multi-Agent Software Development Team
+
+Create:
+
+- Planner agent.
+- Developer agent.
+- Testing agent.
+- Code review agent.
+- Supervisor agent.
+
+Explain the development workflow.
+
+### Project 5: Customer Support Agent
+
+An agent that retrieves knowledge, answers customer questions, and escalates complex requests to a human.
+
+### Project 6: Data Analyst Agent
+
+An agent that analyzes datasets, performs calculations, and produces reports.
+
+Ensure dangerous code execution is sandboxed and constrained.
+
+### Project 7: Production-Ready Enterprise Agent
+
+Build an architecture incorporating:
+
+- Authentication.
+- Authorization.
+- Memory.
+- RAG.
+- MCP.
+- Multiple tools.
+- Human approvals.
+- Observability.
+- Evaluation.
+- Security.
+- Deployment.
+
+For each project provide:
+
+1. Problem statement.
+2. Requirements.
+3. Architecture diagram.
+4. Technology stack.
+5. Directory structure.
+6. Complete implementation.
+7. Explanation of each file.
+8. Environment configuration.
+9. Installation instructions.
+10. Running instructions.
+11. Testing.
+12. Security considerations.
+13. Production improvements.
+
+---
+
+# PART XIII — IMPORTANT ENGINEERING CONCEPTS
+
+## Chapter 23: Essential Concepts Every Agent Engineer Must Know
+
+Create a detailed reference section covering:
+
+- API design.
+- REST.
+- JSON.
+- JSON Schema.
+- Pydantic.
+- Asyncio.
+- Concurrency.
+- Threading.
+- Event loops.
+- Databases.
+- SQL.
+- Redis.
+- Vector databases.
+- Embeddings.
+- HTTP.
+- Authentication.
+- OAuth 2.0.
+- JWT.
+- RBAC.
+- ABAC.
+- Docker.
+- Kubernetes.
+- Message queues.
+- Distributed systems.
+- Caching.
+- Rate limiting.
+- Retries.
+- Circuit breakers.
+- Idempotency.
+- Observability.
+- CI/CD.
+- Cloud infrastructure.
+
+Explain why each is relevant to agent engineering.
+
+---
+
+# PART XIV — KNOWLEDGE AND REFERENCE MATERIAL
+
+## Chapter 24: Glossary
+
+Build a searchable glossary of at least 100 important Agentic AI and software engineering terms.
+
+Every entry should include:
+
+- Term.
+- Clear definition.
+- Technical explanation.
+- Practical example.
+- Related concepts.
+
+## Chapter 25: Architecture Cheat Sheets
+
+Include visual reference diagrams for:
+
+1. Basic AI agent.
+2. ReAct agent.
+3. Planning agent.
+4. Tool-using agent.
+5. RAG agent.
+6. Memory-enabled agent.
+7. Multi-agent system.
+8. Supervisor-worker architecture.
+9. MCP architecture.
+10. Secure enterprise agent.
+11. Production deployment.
+12. Agent evaluation pipeline.
+
+## Chapter 26: Interview Preparation
+
+Create 50+ technical interview questions with detailed answers.
+
+Include:
+
+- Beginner questions.
+- Intermediate questions.
+- Advanced architecture questions.
+- Security questions.
+- Production engineering questions.
+- Scenario-based questions.
+
+Add practical system-design questions such as:
+
+"Design a secure multi-agent system for an enterprise that can access internal documents and perform approved business operations."
+
+Provide a model architectural answer.
+
+## Chapter 27: Learning Roadmap
+
+Create a structured roadmap:
+
+- Stage 1: Python and software fundamentals.
+- Stage 2: Machine learning and LLM fundamentals.
+- Stage 3: Prompt and context engineering.
+- Stage 4: Tool calling.
+- Stage 5: RAG and memory.
+- Stage 6: Agent frameworks.
+- Stage 7: Multi-agent systems.
+- Stage 8: Security and evaluation.
+- Stage 9: Production deployment.
+- Stage 10: Advanced agent architecture.
+
+For each stage specify:
+
+- What to learn.
+- Why to learn it.
+- What to build.
+- Skills to acquire.
+- How to know you are ready for the next stage.
+
+---
+
+# 3. CODE QUALITY REQUIREMENTS
+
+Code examples are a central part of this website.
+
+Use Python as the primary language for agent engineering.
+
+Use modern Python practices:
+
+- Python 3.11+ where appropriate.
+- Type hints.
+- Pydantic.
+- Environment variables.
+- Structured error handling.
+- Logging.
+- Async/await when appropriate.
+- Modular architecture.
+- Clear function names.
+- Meaningful comments.
+- Separation of configuration and business logic.
+
+For each code example:
+
+1. Explain what the code does.
+2. Explain why it is designed that way.
+3. Explain important lines.
+4. Show expected input.
+5. Show expected output.
+6. Explain possible failures.
+7. Show security considerations.
+8. Include installation requirements where necessary.
+
+Do not fabricate APIs or pretend pseudocode is executable.
+
+If API credentials are needed, use environment variables and clearly show placeholders.
+
+If an external API is unavailable, provide a clearly identified mock implementation rather than claiming the code accesses a real service.
+
+Make examples internally consistent and runnable wherever practical.
+
+---
+
+# 4. INTERACTIVE EDUCATIONAL FEATURES
+
+The website must be more than static documentation.
+
+Implement these features:
+
+### A. Interactive Sidebar
+
+- Expandable chapters.
+- Active chapter highlighting.
+- Navigation between chapters.
+- Completion indicators.
+
+### B. Global Search
+
+Allow users to search:
+
+- Chapters.
+- Definitions.
+- Frameworks.
+- Code examples.
+- Security concepts.
+
+### C. Interactive Architecture Diagrams
+
+Allow users to explore components of:
+
+- Agent architecture.
+- Multi-agent systems.
+- RAG.
+- MCP.
+- Secure agent systems.
+
+Clicking a component should display its explanation.
+
+### D. Code Playground
+
+Create a code demonstration area with:
+
+- Syntax highlighting.
+- Copy-to-clipboard functionality.
+- Clear labels for language.
+- Input/output examples.
+- Explanation tabs.
+
+Where safe and practical, provide executable browser-based demonstrations.
+
+Do not execute untrusted Python or arbitrary code in the main page.
+
+### E. Knowledge Checks
+
+At the end of each major chapter, provide:
+
+- Multiple-choice questions.
+- True/false questions.
+- Scenario-based questions.
+- Answers.
+- Detailed explanations.
+
+### F. Progress Tracking
+
+Track completed chapters using browser localStorage.
+
+Include a progress bar and completion percentage.
+
+### G. Glossary Search
+
+Implement filtering and searchable definitions.
+
+### H. Responsive Navigation
+
+Ensure the sidebar works on mobile devices.
+
+---
+
+# 5. CONTENT QUALITY AND TECHNICAL ACCURACY
+
+These requirements are extremely important.
+
+1. Do not produce shallow descriptions.
+2. Do not merely list topics without explaining them.
+3. Explain concepts from first principles.
+4. Use practical engineering scenarios.
+5. Include architecture diagrams wherever they add value.
+6. Explain both benefits and limitations.
+7. Compare alternative approaches.
+8. Clearly distinguish established practices from experimental techniques.
+9. Explain when NOT to use an agent.
+10. Explain when a deterministic workflow is better than autonomous execution.
+11. Discuss real engineering trade-offs.
+12. Include security in every relevant architecture, not only in the security chapter.
+13. Avoid unnecessary repetition.
+14. Maintain consistency in terminology.
+15. Use realistic technical examples.
+
+Use reliable and up-to-date primary documentation wherever possible, especially for:
+
+- Framework APIs.
+- Model provider SDKs.
+- MCP specifications.
+- Security guidance.
+- Deployment technologies.
+
+Provide source links in relevant sections.
+
+Do not invent research papers, documentation links, framework capabilities, or technical standards.
+
+---
+
+# 6. REQUIRED ARCHITECTURAL THINKING
+
+Throughout the website, continuously distinguish between:
+
+- Model capabilities.
+- Agent orchestration.
+- Application logic.
+- Tool execution.
+- Infrastructure.
+- Security enforcement.
+
+Explain that an LLM is not inherently a secure or reliable autonomous system.
+
+An agentic application is an engineered software system consisting of probabilistic models, deterministic control logic, external tools, data systems, permissions, and monitoring.
+
+Demonstrate this distinction using architecture diagrams and code.
+
+Also explain that more autonomy does not automatically mean better engineering.
+
+---
+
+# 7. FINAL WEBSITE EXPERIENCE
+
+The finished website should feel like a combination of:
+
+- An advanced university course.
+- A professional engineering handbook.
+- A technical documentation platform.
+- A practical coding bootcamp.
+- An enterprise architecture reference.
+- An interactive AI engineering textbook.
+
+A learner should be able to use it as their primary structured learning resource for understanding and engineering Agentic AI systems.
+
+## Final deliverables
+
+Generate:
+
+1. Complete HTML file.
+2. All CSS.
+3. All JavaScript.
+4. All educational content.
+5. Interactive architecture diagrams.
+6. Code examples.
+7. Knowledge checks.
+8. Search functionality.
+9. Navigation system.
+10. Glossary.
+11. Learning roadmap.
+12. Security reference material.
+
+If the complete website is too large for one response, do not compress the content into superficial summaries.
+
+Instead:
+
+- Build the website in logical, complete modules.
+- Maintain a consistent visual design and navigation architecture.
+- Continue generating the remaining modules in subsequent parts.
+- Clearly indicate which modules have been completed.
+- Never silently omit a chapter.
+- Preserve technical consistency across all parts.
+
+If file creation is available, create the actual HTML file and supporting assets rather than merely describing what the website should look like.
+
+Before declaring the project complete, verify:
+
+- Navigation works.
+- Search works.
+- Interactive elements work.
+- Code-copy buttons work.
+- Mobile responsiveness works.
+- No broken links.
+- No major JavaScript errors.
+- No missing chapters.
+- Code examples are technically consistent.
+- Security recommendations are accurate.
+
+# THE ULTIMATE OBJECTIVE
+
+Build the most comprehensive, technically accurate, visually excellent, practical, and interactive educational website on Agentic AI and Agentic AI Engineering.
+
+I do not want a basic introduction to AI agents.
+
+I want to understand the entire engineering discipline: how agents think operationally, how they use tools, how they plan, how they remember, how they communicate, how they fail, how they are attacked, how to secure them, how to evaluate them, how to deploy them, and how to operate them reliably at enterprise scale.
+
+Approach this as if you are creating the definitive Agentic AI Engineering textbook and professional training platform.
+
+**DEPTH OVER BREVITY. ENGINEERING OVER HYPE. PRACTICAL IMPLEMENTATION OVER SUPERFICIAL THEORY. SECURITY AND RELIABILITY BY DESIGN.**

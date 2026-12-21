@@ -1,0 +1,6 @@
+{
+  "name": "Agentic Engineering Handbook",
+  "description": "Comprehensive interactive textbook and engineering reference for Agentic AI systems from foundations to production security, evaluation, and deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
